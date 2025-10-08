@@ -1,0 +1,31 @@
+#header-search:focus {
+    box-shadow: none;
+}
+#header-icons svg {
+    cursor: pointer;
+}
+.navbar-toggler {
+    display: none;
+}
+.navbar-collapse {
+    display: flex;
+}
+.navbar-toggler:focus {
+    box-shadow: none !important;
+}
+@media (max-width: 991px) {
+    #header-icons {
+        justify-content: flex-start !important;
+        margin-top: 10px !important;
+    }
+    .navbar-toggler {
+    display: flex;
+}
+.navbar-collapse {
+    display: none;
+}
+.navbar-collapse.visible {
+    display: flex;
+    flex-direction: column;
+  }
+}
